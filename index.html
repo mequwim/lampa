@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Lampa</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial;
+            margin-top: 50px;
+        }
+        img {
+            width: 200px;
+            margin: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            margin: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<h2>💡 Lampa</h2>
+
+<img id="lamp" src="https://www.w3schools.com/js/pic_bulboff.gif" alt="Lampa">
+
+<br>
+
+<button onclick="lampOn()">Yoq</button>
+<button onclick="lampOff()">O‘chir</button>
+
+<script>
+function lampOn() {
+    document.getElementById("lamp").src = "https://www.w3schools.com/js/pic_bulbon.gif";
+}
+function lampOff() {
+    document.getElementById("lamp").src = "https://www.w3schools.com/js/pic_bulboff.gif";
+}
+</script>
+
+</body>
+</html>
